@@ -1,0 +1,3 @@
+/Users/doannang/Desktop/novac.v2/novac/build/CMakeFiles/novac.dir
+/Users/doannang/Desktop/novac.v2/novac/build/CMakeFiles/edit_cache.dir
+/Users/doannang/Desktop/novac.v2/novac/build/CMakeFiles/rebuild_cache.dir
